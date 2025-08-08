@@ -1,0 +1,270 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GERAL */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f9f9fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* CABEÇALHO */
+header {
+  background: linear-gradient(to right, #482a69, #3a3a85);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 2.8em;
+  font-weight: 700;
+}
+
+header p {
+  font-size: 1.2em;
+  font-style: italic;
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+/* MENU */
+nav ul {
+  display: flex;
+  justify-content: center;
+  background-color: #1c1c40;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  display: block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #2d2d6a;
+}
+
+/* TÍTULOS DE SEÇÃO */
+h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #2d2d54;
+  text-align: center;
+}
+
+/* CARDS DE ANIMES */
+.anime-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+  max-width: 300px;
+  width: 100%;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card h3 {
+  font-size: 1.2em;
+  margin: 10px 0 5px;
+  color: #1c1c40;
+}
+
+.card p {
+  font-size: 0.95em;
+  color: #555;
+  flex-grow: 1;
+}
+
+/* ARTIGOS */
+.post {
+  background-color: #fff;
+  padding: 20px;
+  border-left: 5px solid #3a3a85;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.post h3 {
+  margin-bottom: 10px;
+  color: #2d2d54;
+}
+
+/* CONTATO */
+#contato {
+  background-color: #f0f0f5;
+  border-radius: 8px;
+  padding: 40px 20px;
+  margin-top: 40px;
+  text-align: center;
+}
+
+#contato a {
+  color: #2d2d6a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#contato a:hover {
+  text-decoration: underline;
+}
+
+/* MATÉRIA */
+.materia {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  margin-top: 40px;
+}
+
+.materia h2 {
+  color: #2d2d54;
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.autor-data {
+  color: #777;
+  font-size: 0.95em;
+  margin-bottom: 20px;
+}
+
+.imagem-capa {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+  object-fit: cover;
+  height: auto;
+}
+
+.imagem-card {
+  max-width: 350px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.imagem-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.materia h3 {
+  margin-top: 25px;
+  color: #1c1c40;
+  font-size: 1.3em;
+}
+
+.materia p {
+  margin-top: 15px;
+  font-size: 1.05em;
+  color: #444;
+}
+
+.materia blockquote {
+  margin: 20px 0;
+  padding: 15px 25px;
+  background-color: #f0f0f5;
+  border-left: 5px solid #3a3a85;
+  font-style: italic;
+  color: #333;
+  border-radius: 6px;
+}
+
+/* COMENTÁRIOS */
+.comentarios {
+  margin-top: 50px;
+  text-align: center;
+  background-color: #f6f6fa;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.comentarios h3 {
+  margin-bottom: 10px;
+  color: #2d2d54;
+}
+
+
+/* RODAPÉ */
+footer {
+  background-color: #1c1c40;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.9em;
+  margin-top: 40px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2em;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li {
+    margin: 0;
+  }
+
+  .anime-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    height: auto;
+  }
+}
